@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(echo \"exit:$?\")",
+      "Bash(node app.js)",
+      "Bash(curl -s -X POST http://localhost:4001/products -H \"Content-Type: application/json\" -d '{\"name\":\"Test Product\",\"price\":99,\"image\":\"http://dummyimage.com/100\",\"description\":\"test\"}')",
+      "Bash(curl -s http://localhost:4001/products/3)",
+      "Bash(curl -s -X PUT http://localhost:4001/products/3 -H \"Content-Type: application/json\" -d '{\"name\":\"Updated\",\"price\":150,\"image\":\"img\",\"description\":\"updated desc\"}')",
+      "Bash(curl -s -X DELETE http://localhost:4001/products/3)"
+    ]
+  }
+}
